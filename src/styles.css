@@ -83,6 +83,8 @@
 .stars { display: flex; align-items: center; gap: 2px; color: var(--star); }
 .hero-caption { position: absolute; bottom: 25px; right: 40px; z-index: 2; background: var(--background); border-left: 3px solid var(--primary); padding: 12px 18px; box-shadow: var(--shadow-soft); font-size: 12px; }
 .hero-caption span { display: block; font-size: 10px; color: var(--muted-foreground); margin-top: 3px; }
+.hero-mobile-extras { display: none; }
+.hero-treatments-link { font-size: 12px; display: flex; gap: 8px; align-items: center; }
 .trust-strip { background: var(--background); border-bottom: 1px solid var(--border); }
 .trust-inner { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); padding-block: 27px; }
 .trust-item { display: flex; gap: 13px; align-items: center; padding: 0 26px; border-right: 1px solid var(--border); }
@@ -185,16 +187,20 @@
  .desktop-nav,.header-appointment { display: none; }
  .mobile-menu-button { display: inline-flex; }
  .mobile-nav { display: grid; position: absolute; top: 77px; width: 100%; background: var(--background); border-bottom: 1px solid var(--border); padding: 20px; gap: 20px; font-size: 14px; box-shadow: var(--shadow-soft); }
- .hero,.hero-inner { min-height: 710px; }
- .hero-inner { align-items: start; }
- .hero-copy { width: 100%; padding-top: 40px; padding-bottom: 0; }
+ .hero,.hero-inner { min-height: 0; }
+ .hero-inner { display: flex; flex-direction: column; align-items: stretch; }
+ .hero-copy { width: 100%; padding-top: 34px; padding-bottom: 0; order: 1; }
+ .hero-figure { order: 2; position: relative; margin-top: 22px; }
+ .hero-mobile-extras { order: 3; display: grid; justify-items: start; gap: 16px; padding-block: 20px 26px; }
+ .hero-mobile-extras .hero-rating { margin-top: 0; }
+ .hero-copy .hero-rating,.hero-copy .hero-treatments-link { display: none; }
  .eyebrow { font-size: 9px; margin-bottom: 17px; }
  .hero h1 { font-size: 34px; max-width: 440px; line-height: 1.24; }
  .hero-description { font-size: 13px; line-height: 1.75; margin-top: 18px; max-width: 440px; }
  .hero-actions { margin-top: 22px; gap: 15px; }
  .hero-rating { margin-top: 22px; }
- .hero-portrait { height: 280px; width: 100%; right: 0; object-position: bottom center; }
- .hero-caption { bottom: 16px; right: 0; padding: 10px 15px; }
+ .hero-portrait { position: static; height: 290px; width: 100%; object-position: bottom center; }
+ .hero-caption { position: absolute; bottom: 14px; right: 0; padding: 10px 15px; }
  .trust-inner { grid-template-columns: 1fr 1fr; gap: 23px 10px; padding-block: 24px; }
  .trust-item { padding: 0; border: 0; gap: 10px; }
  .trust-item strong { font-size: 11px; }

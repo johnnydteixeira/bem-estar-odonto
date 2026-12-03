@@ -56,13 +56,14 @@ function Index() {
     </div>{menuOpen && <nav className="mobile-nav" aria-label="Navegação no celular">{navigation.map(item => <a key={item.href} href={item.href} onClick={() => setMenuOpen(false)}>{item.name}</a>)}<Button asChild variant="hero" size="cta"><a href={mainWhatsAppUrl} target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)}><WhatsAppIcon /> Agendar avaliação <ArrowUpRight /></a></Button></nav>}</header>
     <main>
       <section className="hero" id="inicio"><div className="container-clinic hero-inner">
-        <img className="hero-portrait" src={vanessa.url} alt="Dra. Vanessa Macedo, cirurgiã-dentista responsável pela Clínica Bem Estar" fetchPriority="high" />
+        <div className="hero-figure"><img className="hero-portrait" src={vanessa.url} alt="Dra. Vanessa Macedo, cirurgiã-dentista responsável pela Clínica Bem Estar" fetchPriority="high" /><div className="hero-caption"><strong>Dra. Vanessa Macedo</strong><span>Cirurgiã-dentista • Cuidado que acolhe</span></div></div>
         <div className="hero-copy"><div className="eyebrow"><span className="h-px w-6 bg-primary" /> CLÍNICA ODONTOLÓGICA EM CAMPO GRANDE - RJ</div>
           <h1>Atendimento odontológico e <span>estética facial</span> em Campo Grande</h1>
           <p className="hero-description">Tratamentos completos para o seu sorriso e harmonização facial com cuidado acolhedor. Fale com a nossa equipe e agende sua avaliação pelo WhatsApp.</p>
-          <div className="hero-actions"><Button asChild variant="hero" size="cta"><a href={mainWhatsAppUrl} target="_blank" rel="noopener noreferrer"><WhatsAppIcon /> AGENDAR MINHA AVALIAÇÃO <ArrowUpRight /></a></Button><a href="#tratamentos">Conheça os tratamentos <ArrowRight size={15} /></a></div>
+          <div className="hero-actions"><Button asChild variant="hero" size="cta"><a href={mainWhatsAppUrl} target="_blank" rel="noopener noreferrer"><WhatsAppIcon /> AGENDAR MINHA AVALIAÇÃO <ArrowUpRight /></a></Button><a className="hero-treatments-link" href="#tratamentos">Conheça os tratamentos <ArrowRight size={15} /></a></div>
           <div className="hero-rating"><Stars /><span><strong className="text-foreground">4,8 no Google</strong> · Mais de 36 avaliações</span></div>
-        </div><div className="hero-caption"><strong>Dra. Vanessa Macedo</strong><span>Cirurgiã-dentista • Cuidado que acolhe</span></div>
+        </div>
+        <div className="hero-mobile-extras"><div className="hero-rating"><Stars /><span><strong className="text-foreground">4,8 no Google</strong> · Mais de 36 avaliações</span></div><a className="hero-treatments-link" href="#tratamentos">Conheça os tratamentos <ArrowRight size={15} /></a></div>
       </div></section>
       <div className="trust-strip"><div className="container-clinic trust-inner">
         {[{ icon: HeartHandshake, title: "Atendimento humanizado", text: "Você em primeiro lugar" }, { icon: ShieldCheck, title: "Profissionais qualificados", text: "Cuidado e atenção em cada detalhe" }, { icon: Users, title: "Para toda a família", text: "Da infância à vida adulta" }, { icon: MapPin, title: "Duas unidades no Rio", text: "Campo Grande e Bangu" }].map(item => <div className="trust-item" key={item.title}><item.icon /><div className="min-w-0"><strong>{item.title}</strong><span>{item.text}</span></div></div>)}
