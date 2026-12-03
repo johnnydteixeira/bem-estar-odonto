@@ -32,5 +32,6 @@ use the editor.
 ## Application conventions
 - Keep clinic contact data and WhatsApp/maps URL construction in a shared browser-safe module, with contact-rule tests to prevent unit mix-ups.
 - Every appointment CTA (header, hero, sections, treatment cards, floating button) links straight to the main WhatsApp number; only a unit card's own button uses that unit's number.
+- WhatsApp CTAs use a single native anchor through Button asChild; GTM alone tracks link clicks, with no parallel gtag/dataLayer conversion calls or programmatic navigation, to avoid duplicate conversions.
 - Use the global CSS semantic theme and shared Button variants for presentation; images live in public/images and are referenced by absolute /images paths (asset CDN URLs 404 on Netlify).
 - Keep patient quotes in a focused review component with original source links and unit attribution so testimonials remain traceable.
