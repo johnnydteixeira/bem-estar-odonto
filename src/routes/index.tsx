@@ -57,9 +57,9 @@ function Index() {
     <main>
       <section className="hero" id="inicio"><div className="container-clinic hero-inner">
         <img className="hero-portrait" src={vanessa.url} alt="Dra. Vanessa Macedo, cirurgiã-dentista responsável pela Clínica Bem Estar" fetchPriority="high" />
-        <div className="hero-copy"><div className="eyebrow"><span className="h-px w-6 bg-primary" /> Cuidado de verdade. Sorrisos com bem-estar.</div>
-          <h1>Seu sorriso merece <span>cuidado, atenção</span> e profissionalismo!</h1>
-          <p className="hero-description">Da prevenção à estética dental, oferecemos tratamentos odontológicos para cuidar da sua saúde bucal e transformar seu sorriso.</p>
+        <div className="hero-copy"><div className="eyebrow"><span className="h-px w-6 bg-primary" /> CLÍNICA ODONTOLÓGICA EM CAMPO GRANDE - RJ</div>
+          <h1>Atendimento odontológico e <span>estética facial</span> em Campo Grande</h1>
+          <p className="hero-description">Tratamentos completos para o seu sorriso e harmonização facial com cuidado acolhedor. Fale com a nossa equipe e agende sua avaliação pelo WhatsApp.</p>
           <div className="hero-actions"><Button asChild variant="hero" size="cta"><a href={mainWhatsAppUrl} target="_blank" rel="noopener noreferrer"><WhatsAppIcon /> AGENDAR MINHA AVALIAÇÃO <ArrowUpRight /></a></Button><a href="#tratamentos">Conheça os tratamentos <ArrowRight size={15} /></a></div>
           <div className="hero-rating"><Stars /><span><strong className="text-foreground">4,8 no Google</strong> · Mais de 36 avaliações</span></div>
         </div><div className="hero-caption"><strong>Dra. Vanessa Macedo</strong><span>Cirurgiã-dentista • Cuidado que acolhe</span></div>
