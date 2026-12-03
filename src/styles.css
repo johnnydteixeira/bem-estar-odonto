@@ -26,6 +26,7 @@
   --color-whatsapp: var(--whatsapp);
   --color-whatsapp-foreground: var(--primary-foreground);
   --color-brand-detail: var(--brand-detail);
+  --color-unit-bangu: var(--unit-bangu);
   --radius-sm: 4px;
   --radius-md: 6px;
   --radius-lg: 8px;
@@ -43,6 +44,7 @@
   --accent: oklch(.93 .035 231);
   --border: oklch(.91 .017 231);
   --whatsapp: oklch(.49 .123 157);
+  --unit-bangu: #1c7ec3;
   --brand-detail: oklch(.51 .075 11);
   --star: oklch(.79 .151 81);
   --hero-surface: oklch(.958 .021 233);
