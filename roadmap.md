@@ -9,3 +9,4 @@
 - [x] Auditar todas as imagens, padronizar os arquivos locais e atualizar as importações.
 - [x] Adicionar a foto enviada ao cartão Aparelhos ortodônticos, sem cortes em todas as telas.
 - [x] Trocar a foto do cartão Aparelhos ortodônticos pelo vídeo enviado, visível por inteiro em todas as telas.
+- [x] Abrir o WhatsApp direto dos botões principais (sem janela de escolha) e só o botão de Bangu no número de Bangu.

@@ -31,6 +31,6 @@ use the editor.
 
 ## Application conventions
 - Keep clinic contact data and WhatsApp/maps URL construction in a shared browser-safe module, with contact-rule tests to prevent unit mix-ups.
-- Appointment CTAs open a unit chooser before linking to WhatsApp; direct unit CTAs use that unit's number.
+- Every appointment CTA (header, hero, sections, treatment cards, floating button) links straight to the main WhatsApp number; only a unit card's own button uses that unit's number.
 - Use the global CSS semantic theme and shared Button variants for presentation; images live in public/images and are referenced by absolute /images paths (asset CDN URLs 404 on Netlify).
 - Keep patient quotes in a focused review component with original source links and unit attribution so testimonials remain traceable.

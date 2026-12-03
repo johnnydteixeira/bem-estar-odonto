@@ -3,11 +3,14 @@ export const units = [
   { name: "Bangu", address: "Rua Roque Barbosa, 661 - Bangu, Rio de Janeiro - RJ", phone: "(21) 2146-5709", whatsapp: "5521973786882" },
 ] as const;
 
-export function whatsappUrl(number: string, treatment?: string) {
-  void treatment;
-  const message = "Olá! Vim pelo site e gostaria de agendar uma avaliação na Clínica Odontológica Bem Estar.";
-  return `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
+export const whatsappMessage = "Olá! Vim pelo site e gostaria de agendar uma avaliação.";
+
+export function whatsappUrl(number: string) {
+  return `https://wa.me/${number}?text=${encodeURIComponent(whatsappMessage)}`;
 }
+
+/** Link de todos os botões principais: a equipe de Campo Grande recebe o agendamento. */
+export const mainWhatsAppUrl = whatsappUrl(units[0].whatsapp);
 
 export function mapsUrl(address: string) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
